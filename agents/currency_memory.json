@@ -1,0 +1,1 @@
+{"last_amount": "400", "last_from": "USD", "last_to": "JPY", "history": [{"query": "Convert 100 USD to EUR", "amount": "100", "from": "USD", "to": "EUR", "result": 85.9219}, {"query": "Convert 400 to JPY", "amount": "400", "from": "USD", "to": "JPY", "result": 63341.54502799999}]}
